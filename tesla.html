@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 
 <head>
   <meta charset="UTF-8">
@@ -7,47 +7,47 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Electric cars, Solar & Clean Energy | Tesla</title>
   <link rel="shortcut icon" href="./images/favicon.ico" type="image/x-icon">
+  <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
 </head>
 
-<body>
-  <header class="navbar">
+<body class="font-sans text-[#171a20] antialiased">
+  <header class="fixed top-0 z-10 flex w-full items-center justify-between px-8 py-4">
     <!-- Logo -->
     <img src="./images/tesla.svg" alt="tesla logo" class="h-6">
     <!-- Nav Links -->
-    <div class="hidden lg:block">
-      <a href="#modelS" class="nav_link">Model
-        S</a>
-      <a href="#model3" class="nav_link">Model 3</a>
-      <a href="#modelX" class="nav_link">Model X</a>
-      <a href="#modelY" class="nav_link">Model Y</a>
-      <a href="#solarRoof" class="nav_link">Solar Roof</a>
-      <a href="#solarPanels" class="nav_link">Solar Panels</a>
+    <div class="hidden lg:flex lg:space-x-2">
+      <a href="#modelS" class="rounded-md px-3 py-1.5 text-sm font-medium transition hover:bg-black/5">Model S</a>
+      <a href="#model3" class="rounded-md px-3 py-1.5 text-sm font-medium transition hover:bg-black/5">Model 3</a>
+      <a href="#modelX" class="rounded-md px-3 py-1.5 text-sm font-medium transition hover:bg-black/5">Model X</a>
+      <a href="#modelY" class="rounded-md px-3 py-1.5 text-sm font-medium transition hover:bg-black/5">Model Y</a>
+      <a href="#solarRoof" class="rounded-md px-3 py-1.5 text-sm font-medium transition hover:bg-black/5">Solar Roof</a>
+      <a href="#solarPanels" class="rounded-md px-3 py-1.5 text-sm font-medium transition hover:bg-black/5">Solar Panels</a>
     </div>
     <!-- Ext Links -->
-    <div>
-      <a href="#shop" class="nav_link hidden lg:block">Shop</a>
-      <a href="#account" class="nav_link hidden lg:block">Account</a>
-      <a href="#menu" class="nav_link">Menu</a>
+    <div class="flex items-center space-x-2">
+      <a href="#shop" class="hidden rounded-md px-3 py-1.5 text-sm font-medium transition hover:bg-black/5 lg:block">Shop</a>
+      <a href="#account" class="hidden rounded-md px-3 py-1.5 text-sm font-medium transition hover:bg-black/5 lg:block">Account</a>
+      <a href="#menu" class="rounded-md px-3 py-1.5 text-sm font-medium transition hover:bg-black/5">Menu</a>
     </div>
   </header>
 
   <!-- Model S Section Start -->
-  <section id="modelS" class="car_section">
-    <img src="./images/ModelS.jfif" alt="Model S Image" class="car_img">
+  <section id="modelS" class="relative h-screen w-full overflow-hidden">
+    <img src="./images/ModelS.jfif" alt="Model S Image" class="h-full w-full object-cover">
 
-    <div class='car_details transform_50'>
-      <h1 class="model_name">Model S</h1>
-      <h2 class="tag_line">Order Online for <span class="underline cursor-pointer">Touchless Delivery</span></h2>
+    <div class="absolute top-[16%] left-1/2 w-full -translate-x-1/2 text-center">
+      <h1 class="text-4xl font-semibold tracking-tight sm:text-5xl">Model S</h1>
+      <h2 class="mt-1 text-sm sm:text-base">Order Online for <span class="cursor-pointer underline">Touchless Delivery</span></h2>
     </div>
 
-    <div class="car_buttons transform_50">
-      <button class="btn">Custom Order</button>
-      <button class="btn inventory">Existing Inventory</button>
+    <div class="absolute bottom-[12%] left-1/2 flex w-full max-w-xl -translate-x-1/2 flex-col items-center justify-center gap-4 px-6 sm:flex-row">
+      <button class="w-full rounded-full bg-[#171a20]/80 px-10 py-2.5 text-xs font-medium uppercase tracking-wider text-white transition hover:bg-[#171a20] sm:w-64">Custom Order</button>
+      <button class="w-full rounded-full bg-[#f4f4f4]/80 px-10 py-2.5 text-xs font-medium uppercase tracking-wider text-[#393c41] transition hover:bg-[#f4f4f4] sm:w-64">Existing Inventory</button>
     </div>
 
-    <a href="#model3">
-      <svg class="down_svg" viewBox="0 0 30 30" xmlns="http://www.w3.org/2000/svg">
+    <a href="#model3" class="absolute bottom-4 left-1/2 -translate-x-1/2 animate-bounce">
+      <svg class="h-8 w-8" viewBox="0 0 30 30" xmlns="http://www.w3.org/2000/svg">
         <path stroke="var(--tds-icon--fill, #171a20)" stroke-width="1.5" d="m19.5 12.5-4.5 4-4.5-4" fill="none"
           stroke-linecap="round" stroke-linejoin="round" />
       </svg>
@@ -56,21 +56,21 @@
   <!-- Model S Section End -->
 
   <!-- Model 3 Section Start -->
-  <section id="model3" class="car_section">
-    <img src="./images/Model3.jfif" alt="Model 3 Image" class="car_img">
+  <section id="model3" class="relative h-screen w-full overflow-hidden">
+    <img src="./images/Model3.jfif" alt="Model 3 Image" class="h-full w-full object-cover">
 
-    <div class='car_details transform_50'>
-      <h1 class="model_name">Model 3</h1>
-      <h2 class="tag_line">Order Online for <span class="underline cursor-pointer">Touchless Delivery</span></h2>
+    <div class="absolute top-[16%] left-1/2 w-full -translate-x-1/2 text-center">
+      <h1 class="text-4xl font-semibold tracking-tight sm:text-5xl">Model 3</h1>
+      <h2 class="mt-1 text-sm sm:text-base">Order Online for <span class="cursor-pointer underline">Touchless Delivery</span></h2>
     </div>
 
-    <div class="car_buttons transform_50">
-      <button class="btn">Custom Order</button>
-      <button class="btn inventory">Existing Inventory</button>
+    <div class="absolute bottom-[12%] left-1/2 flex w-full max-w-xl -translate-x-1/2 flex-col items-center justify-center gap-4 px-6 sm:flex-row">
+      <button class="w-full rounded-full bg-[#171a20]/80 px-10 py-2.5 text-xs font-medium uppercase tracking-wider text-white transition hover:bg-[#171a20] sm:w-64">Custom Order</button>
+      <button class="w-full rounded-full bg-[#f4f4f4]/80 px-10 py-2.5 text-xs font-medium uppercase tracking-wider text-[#393c41] transition hover:bg-[#f4f4f4] sm:w-64">Existing Inventory</button>
     </div>
 
-    <a href="#modelX">
-      <svg class="down_svg" viewBox="0 0 30 30" xmlns="http://www.w3.org/2000/svg">
+    <a href="#modelX" class="absolute bottom-4 left-1/2 -translate-x-1/2 animate-bounce">
+      <svg class="h-8 w-8" viewBox="0 0 30 30" xmlns="http://www.w3.org/2000/svg">
         <path stroke="var(--tds-icon--fill, #171a20)" stroke-width="1.5" d="m19.5 12.5-4.5 4-4.5-4" fill="none"
           stroke-linecap="round" stroke-linejoin="round" />
       </svg>
@@ -79,21 +79,21 @@
   <!-- Model 3 Section End -->
 
   <!-- Model X Section Start -->
-  <section id="modelX" class="car_section">
-    <img src="./images/ModelX.jfif" alt="ModelX Image" class="car_img">
+  <section id="modelX" class="relative h-screen w-full overflow-hidden">
+    <img src="./images/ModelX.jfif" alt="ModelX Image" class="h-full w-full object-cover">
 
-    <div class='car_details transform_50'>
-      <h1 class="model_name">Model X</h1>
-      <h2 class="tag_line">Order Online for <span class="underline cursor-pointer">Touchless Delivery</span></h2>
+    <div class="absolute top-[16%] left-1/2 w-full -translate-x-1/2 text-center">
+      <h1 class="text-4xl font-semibold tracking-tight sm:text-5xl">Model X</h1>
+      <h2 class="mt-1 text-sm sm:text-base">Order Online for <span class="cursor-pointer underline">Touchless Delivery</span></h2>
     </div>
 
-    <div class="car_buttons transform_50">
-      <button class="btn">Custom Order</button>
-      <button class="btn inventory">Existing Inventory</button>
+    <div class="absolute bottom-[12%] left-1/2 flex w-full max-w-xl -translate-x-1/2 flex-col items-center justify-center gap-4 px-6 sm:flex-row">
+      <button class="w-full rounded-full bg-[#171a20]/80 px-10 py-2.5 text-xs font-medium uppercase tracking-wider text-white transition hover:bg-[#171a20] sm:w-64">Custom Order</button>
+      <button class="w-full rounded-full bg-[#f4f4f4]/80 px-10 py-2.5 text-xs font-medium uppercase tracking-wider text-[#393c41] transition hover:bg-[#f4f4f4] sm:w-64">Existing Inventory</button>
     </div>
 
-    <a href="#modelY">
-      <svg class="down_svg" viewBox="0 0 30 30" xmlns="http://www.w3.org/2000/svg">
+    <a href="#modelY" class="absolute bottom-4 left-1/2 -translate-x-1/2 animate-bounce">
+      <svg class="h-8 w-8" viewBox="0 0 30 30" xmlns="http://www.w3.org/2000/svg">
         <path stroke="var(--tds-icon--fill, #171a20)" stroke-width="1.5" d="m19.5 12.5-4.5 4-4.5-4" fill="none"
           stroke-linecap="round" stroke-linejoin="round" />
       </svg>
@@ -102,21 +102,21 @@
   <!-- Model X Section End -->
 
   <!-- Model Y Section Start -->
-  <section id="modelY" class="car_section">
-    <img src="./images/ModelY.jfif" alt="Model Y Image" class="car_img">
+  <section id="modelY" class="relative h-screen w-full overflow-hidden">
+    <img src="./images/ModelY.jfif" alt="Model Y Image" class="h-full w-full object-cover">
 
-    <div class='car_details transform_50'>
-      <h1 class="model_name">Model Y</h1>
-      <h2 class="tag_line">Order Online for <span class="underline cursor-pointer">Touchless Delivery</span></h2>
+    <div class="absolute top-[16%] left-1/2 w-full -translate-x-1/2 text-center">
+      <h1 class="text-4xl font-semibold tracking-tight sm:text-5xl">Model Y</h1>
+      <h2 class="mt-1 text-sm sm:text-base">Order Online for <span class="cursor-pointer underline">Touchless Delivery</span></h2>
     </div>
 
-    <div class="car_buttons transform_50">
-      <button class="btn">Custom Order</button>
-      <button class="btn inventory">Existing Inventory</button>
+    <div class="absolute bottom-[12%] left-1/2 flex w-full max-w-xl -translate-x-1/2 flex-col items-center justify-center gap-4 px-6 sm:flex-row">
+      <button class="w-full rounded-full bg-[#171a20]/80 px-10 py-2.5 text-xs font-medium uppercase tracking-wider text-white transition hover:bg-[#171a20] sm:w-64">Custom Order</button>
+      <button class="w-full rounded-full bg-[#f4f4f4]/80 px-10 py-2.5 text-xs font-medium uppercase tracking-wider text-[#393c41] transition hover:bg-[#f4f4f4] sm:w-64">Existing Inventory</button>
     </div>
 
-    <a href="#solarRoof">
-      <svg class="down_svg" viewBox="0 0 30 30" xmlns="http://www.w3.org/2000/svg">
+    <a href="#solarRoof" class="absolute bottom-4 left-1/2 -translate-x-1/2 animate-bounce">
+      <svg class="h-8 w-8" viewBox="0 0 30 30" xmlns="http://www.w3.org/2000/svg">
         <path stroke="var(--tds-icon--fill, #171a20)" stroke-width="1.5" d="m19.5 12.5-4.5 4-4.5-4" fill="none"
           stroke-linecap="round" stroke-linejoin="round" />
       </svg>
@@ -125,21 +125,21 @@
   <!-- Model Y Section End -->
 
   <!-- Solar Roof Section Start -->
-  <section id="solarRoof" class="car_section">
-    <img src="./images/SolarRoof.jfif" alt="Solar Roof Image" class="car_img">
+  <section id="solarRoof" class="relative h-screen w-full overflow-hidden">
+    <img src="./images/SolarRoof.jfif" alt="Solar Roof Image" class="h-full w-full object-cover">
 
-    <div class='car_details transform_50'>
-      <h1 class="model_name">Solar Roof</h1>
-      <h2 class="tag_line">Order Online for <span class="underline cursor-pointer">Touchless Delivery</span></h2>
+    <div class="absolute top-[16%] left-1/2 w-full -translate-x-1/2 text-center">
+      <h1 class="text-4xl font-semibold tracking-tight sm:text-5xl">Solar Roof</h1>
+      <h2 class="mt-1 text-sm sm:text-base">Order Online for <span class="cursor-pointer underline">Touchless Delivery</span></h2>
     </div>
 
-    <div class="car_buttons transform_50">
-      <button class="btn">Custom Order</button>
-      <button class="btn inventory">Existing Inventory</button>
+    <div class="absolute bottom-[12%] left-1/2 flex w-full max-w-xl -translate-x-1/2 flex-col items-center justify-center gap-4 px-6 sm:flex-row">
+      <button class="w-full rounded-full bg-[#171a20]/80 px-10 py-2.5 text-xs font-medium uppercase tracking-wider text-white transition hover:bg-[#171a20] sm:w-64">Custom Order</button>
+      <button class="w-full rounded-full bg-[#f4f4f4]/80 px-10 py-2.5 text-xs font-medium uppercase tracking-wider text-[#393c41] transition hover:bg-[#f4f4f4] sm:w-64">Existing Inventory</button>
     </div>
 
-    <a href="#solarPanels">
-      <svg class="down_svg" viewBox="0 0 30 30" xmlns="http://www.w3.org/2000/svg">
+    <a href="#solarPanels" class="absolute bottom-4 left-1/2 -translate-x-1/2 animate-bounce">
+      <svg class="h-8 w-8" viewBox="0 0 30 30" xmlns="http://www.w3.org/2000/svg">
         <path stroke="var(--tds-icon--fill, #171a20)" stroke-width="1.5" d="m19.5 12.5-4.5 4-4.5-4" fill="none"
           stroke-linecap="round" stroke-linejoin="round" />
       </svg>
@@ -148,19 +148,18 @@
   <!-- Solar Roof Section End -->
 
   <!-- Solar Panels Section Start -->
-  <section id="solarPanels" class="car_section">
-    <img src="./images/SolarPanels.jfif" alt="Solar Panels Image" class="car_img">
+  <section id="solarPanels" class="relative h-screen w-full overflow-hidden">
+    <img src="./images/SolarPanels.jfif" alt="Solar Panels Image" class="h-full w-full object-cover">
 
-    <div class='car_details transform_50'>
-      <h1 class="model_name">Solar Panels</h1>
-      <h2 class="tag_line">Order Online for <span class="underline cursor-pointer">Touchless Delivery</span></h2>
+    <div class="absolute top-[16%] left-1/2 w-full -translate-x-1/2 text-center">
+      <h1 class="text-4xl font-semibold tracking-tight sm:text-5xl">Solar Panels</h1>
+      <h2 class="mt-1 text-sm sm:text-base">Order Online for <span class="cursor-pointer underline">Touchless Delivery</span></h2>
     </div>
 
-    <div class="car_buttons transform_50">
-      <button class="btn">Custom Order</button>
-      <button class="btn inventory">Existing Inventory</button>
+    <div class="absolute bottom-[12%] left-1/2 flex w-full max-w-xl -translate-x-1/2 flex-col items-center justify-center gap-4 px-6 sm:flex-row">
+      <button class="w-full rounded-full bg-[#171a20]/80 px-10 py-2.5 text-xs font-medium uppercase tracking-wider text-white transition hover:bg-[#171a20] sm:w-64">Custom Order</button>
+      <button class="w-full rounded-full bg-[#f4f4f4]/80 px-10 py-2.5 text-xs font-medium uppercase tracking-wider text-[#393c41] transition hover:bg-[#f4f4f4] sm:w-64">Existing Inventory</button>
     </div>
-
   </section>
   <!-- Solar Panels Section End -->
 
